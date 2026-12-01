@@ -1,5 +1,5 @@
 <div align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Cascadia+Code&weight=700&size=17&color=C98A4A&center=false&pause=100000&lines=Saluton,+Mi%27estas+Asayar." alt="Hi"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Cascadia+Code&weight=700&size=17&color=C98A4A&center=false&pause=100000&lines=Saluton,+mi+estas+Asayar." alt="Hi"/>
   <p>
     <code>Student</code>
     <code>Esperantisto</code>
