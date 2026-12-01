@@ -1,17 +1,17 @@
 <div align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Cascadia+Code&weight=700&size=17&color=C98A4A&center=false&pause=100000&lines=Hi,+I%27m+Asayar." alt="Hi"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Cascadia+Code&weight=700&size=17&color=C98A4A&center=false&pause=100000&lines=Saluton,+Mi%27estas+Asayar." alt="Hi"/>
   <p>
     <code>Student</code>
-    <code>Learning VR</code>
-    <code>C# / Unity</code>
+    <code>Esperantisto</code>
+    <code>C# & Unity</code>
   </p>
 </div>
 
 <p>
   <samp>
-    <a href="https://github.com/Asayarr?tab=repositories">Repos</a> ·
-    <a href="https://github.com/Asayarr?tab=stars">Stars</a> ·
-    <a href="https://github.com/Asayarr">GitHub</a>
+    <a href="https://www.luogu.com.cn/user/2187569">Luogu</a> ·
+    <a href="https://space.bilibili.com/471499330?spm_id_from=333.1007.0.0">Bilibili</a> ·
+    <a href="https://leetcode.cn/u/competent-mosermuc/">LeetCode</a>
   </samp>
 </p>
 
