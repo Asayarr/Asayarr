@@ -21,7 +21,7 @@
 
 - keeping notes and experiments in the repos here
 
-btw the best interface is the one you stop noticing.
+btw beyond code dont miss K-ON!
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Asayarr/Asayarr/output/github-contribution-grid-snake-dark.svg">
